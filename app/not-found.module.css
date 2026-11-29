@@ -1,0 +1,27 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 24px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 16px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.description {
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.link {
+  color: #5865e0;
+  text-decoration: underline;
+}
+
