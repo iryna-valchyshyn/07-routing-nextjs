@@ -42,10 +42,14 @@ export default function NotePreviewClient({
           <article className={styles.card}>
             <h1 className={styles.title}>{note.title}</h1>
 
-            <p className={styles.content}>{note.content}</p>
+           <p className={styles.content}>{note.content}</p>
+
+            <p className={styles.date}>
+            Created: {new Date(note.createdAt).toLocaleString()}
+            </p>
 
             <div className={styles.footer}>
-              <span className={styles.tag}>{note.tag}</span>
+            <span className={styles.tag}>{note.tag}</span>
             </div>
           </article>
         )}
